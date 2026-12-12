@@ -1,0 +1,8 @@
+b=250
+s=10
+d=4
+B3,e. B3,e. B4,e. B3,b. D4,b. FG4,e. GA4,e. A4,b. GA4,w.
+A3,e. A3,e. A4,e. A3,e. CD4,b. E4,e. FG4,e. G4,b. FG4,e. G4,e. A3,e. GA3,e, A3,b.
+FG3,e. FG3,e. FG4,e. FG3,e. E4,b. DE4,e. E4,e. FG3,b. FG4,b. FG3,w.  
+FG3,e. FG3,e. FG4,e. FG3,e. E4,b. DE4,e. E4,e. FG3,b. FG4,b. FG3,e. FG3,e. GA3,e. AB3,e.
+.
