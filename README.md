@@ -1,4 +1,4 @@
-#Driver para buzzer con arduino y raspberry pi 
+# Driver para buzzer con arduino y raspberry pi 
 
 este es un driver que permite reproducir canciones con un buzzer pasivo, dadas las notas de la canción y la duración de cada nota, en este proyecto se hace un pequeño port de algunas funciones de la libreria arduino para manejar los gpio en la raspberry pi, como _pinMode()_, _digitalWrite()_, _digitalRead()_, _millis()_, _delay()_, _delayMicroseconds()_, para por medio de estas funciones reproducir melodias en un buzzer.
 
